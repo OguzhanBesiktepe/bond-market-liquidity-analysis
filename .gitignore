@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite DB (optional if large)
+finance.db
+
+# VSCode settings
+.vscode/
